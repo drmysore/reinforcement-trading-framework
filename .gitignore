@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs and checkpoints
+logs/
+checkpoints/
+wandb/
+*.pt
+*.pth
+
+# Data
+/data/
